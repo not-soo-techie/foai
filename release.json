@@ -1,0 +1,139 @@
+{
+ "note": "Release times of the class pages (IST). Made by tools/class_site_2cr.py; uploaded with the pages. null = stays closed.",
+ "pages": {
+  "lec01": {
+   "label": "Lecture 1",
+   "at": "2027-01-01T22:48+05:30"
+  },
+  "lec02": {
+   "label": "Lecture 2",
+   "at": "2027-01-10T20:00+05:30"
+  },
+  "lec03": {
+   "label": "Lecture 3",
+   "at": "2027-01-12T20:00+05:30"
+  },
+  "lec04": {
+   "label": "Lecture 4",
+   "at": "2027-01-17T20:00+05:30"
+  },
+  "lec04-2": {
+   "label": "Lecture 4, page 2",
+   "at": "2027-01-18T11:47+05:30",
+   "in_class": true
+  },
+  "lec05": {
+   "label": "Lecture 5",
+   "at": "2027-01-19T20:00+05:30"
+  },
+  "lec06": {
+   "label": "Lecture 6",
+   "at": "2027-01-24T20:00+05:30"
+  },
+  "lec07": {
+   "label": "Lecture 7",
+   "at": "2027-01-26T20:00+05:30"
+  },
+  "lec08": {
+   "label": "Lecture 8",
+   "at": "2027-01-31T20:00+05:30"
+  },
+  "lec08-2": {
+   "label": "Lecture 8, page 2",
+   "at": "2027-02-01T12:30+05:30",
+   "in_class": true
+  },
+  "lec09": {
+   "label": "Lecture 9",
+   "at": "2027-02-02T20:00+05:30"
+  },
+  "lec10": {
+   "label": "Lecture 10",
+   "at": "2027-02-07T20:00+05:30"
+  },
+  "lec11": {
+   "label": "Lecture 11",
+   "at": "2027-02-09T20:00+05:30"
+  },
+  "lec12": {
+   "label": "Lecture 12",
+   "at": "2027-02-14T20:00+05:30"
+  },
+  "lec13": {
+   "label": "Lecture 13",
+   "at": "2027-02-16T20:00+05:30"
+  },
+  "lec14": {
+   "label": "Lecture 14",
+   "at": "2027-02-21T20:00+05:30"
+  },
+  "lec15": {
+   "label": "Lecture 15",
+   "at": "2027-02-23T20:00+05:30"
+  },
+  "lec16": {
+   "label": "Lecture 16",
+   "at": "2027-02-28T20:00+05:30"
+  },
+  "lec17": {
+   "label": "Lecture 17",
+   "at": "2027-03-02T20:00+05:30"
+  },
+  "lec18": {
+   "label": "Lecture 18",
+   "at": "2027-03-07T20:00+05:30"
+  },
+  "lec19": {
+   "label": "Lecture 19",
+   "at": "2027-03-14T20:00+05:30"
+  },
+  "lec20": {
+   "label": "Lecture 20",
+   "at": "2027-03-17T11:00+05:30",
+   "in_class": true
+  },
+  "lec21": {
+   "label": "Lecture 21",
+   "at": "2027-03-22T20:00+05:30"
+  },
+  "lec22": {
+   "label": "Lecture 22",
+   "at": "2027-03-24T20:00+05:30"
+  },
+  "lec23": {
+   "label": "Lecture 23",
+   "at": "2027-03-30T10:00+05:30",
+   "in_class": true
+  },
+  "lec24": {
+   "label": "Lecture 24",
+   "at": "2027-03-31T20:00+05:30"
+  },
+  "w01": {
+   "label": "Week 1 lab",
+   "at": null
+  },
+  "w01-after": {
+   "label": "Week 1 lab, after class",
+   "at": null,
+   "of": "w01"
+  },
+  "w02": {
+   "label": "Week 2 lab",
+   "at": null
+  },
+  "w03": {
+   "label": "Week 3 lab",
+   "at": null
+  },
+  "w04": {
+   "label": "Week 4 lab",
+   "at": null
+  },
+  "w04-after": {
+   "label": "Week 4 lab, after class",
+   "at": null,
+   "of": "w04"
+  }
+ }
+}
